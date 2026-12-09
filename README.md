@@ -77,6 +77,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2301-match-substring-after-replacement](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -158,6 +159,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2256-minimum-average-difference](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2747-count-zero-request-servers) |
@@ -360,6 +362,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -735,6 +738,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2301-match-substring-after-replacement) |
 ## Counting Sort
 |  |
 | ------- |

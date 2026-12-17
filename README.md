@@ -357,6 +357,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0076-minimum-window-substring](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0125-valid-palindrome) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0344-reverse-string) |
 | [0409-longest-palindrome](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0409-longest-palindrome) |
@@ -458,6 +459,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0199-binary-tree-right-side-view) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
@@ -650,6 +652,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0145-binary-tree-postorder-traversal](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0543-diameter-of-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1267-count-servers-that-communicate) |
@@ -702,6 +705,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0155-min-stack](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0232-implement-queue-using-stacks) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
@@ -816,6 +820,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0145-binary-tree-postorder-traversal](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0543-diameter-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -836,6 +841,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0145-binary-tree-postorder-traversal](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0543-diameter-of-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2265-count-nodes-equal-to-average-of-subtree) |

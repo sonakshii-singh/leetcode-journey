@@ -475,6 +475,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0199-binary-tree-right-side-view](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0199-binary-tree-right-side-view) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0301-remove-invalid-parentheses) |
+| [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1096-brace-expansion-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
@@ -489,6 +490,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 ## Union-Find
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -530,6 +532,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
 | [2076-process-restricted-friend-requests](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -675,6 +678,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1267-count-servers-that-communicate) |

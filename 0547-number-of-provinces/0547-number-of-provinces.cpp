@@ -17,7 +17,6 @@ public:
             for(int j=0; j<n; j++){
                 if(mat[i][j]==1 && i!=j){
                     adj[i].push_back(j);
-                    adj[j].push_back(i);
                 }
             }
         }

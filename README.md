@@ -477,6 +477,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0301-remove-invalid-parentheses](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0301-remove-invalid-parentheses) |
 | [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1267-count-servers-that-communicate) |
@@ -561,6 +562,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1140-stone-game-ii) |
@@ -609,6 +611,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0078-subsets](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1386-cinema-seat-allocation) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -681,6 +684,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0543-diameter-of-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1992-find-all-groups-of-farmland) |

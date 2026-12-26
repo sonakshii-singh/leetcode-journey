@@ -119,6 +119,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0136-single-number) |
+| [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0204-count-primes) |
 | [0349-intersection-of-two-arrays](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0410-split-array-largest-sum) |
@@ -473,6 +474,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0301-remove-invalid-parentheses) |
 | [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
@@ -491,6 +493,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1267-count-servers-that-communicate) |
@@ -517,6 +520,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
 | [0835-image-overlap](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1260-shift-2d-grid) |
@@ -677,6 +681,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0144-binary-tree-preorder-traversal](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |

@@ -136,6 +136,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0835-image-overlap](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0904-fruit-into-baskets) |
+| [0994-rotting-oranges](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1020-number-of-enclaves) |
@@ -487,6 +488,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
@@ -532,6 +534,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0835-image-overlap) |
+| [0994-rotting-oranges](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1260-shift-2d-grid) |

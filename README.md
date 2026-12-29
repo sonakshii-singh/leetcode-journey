@@ -129,6 +129,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0486-predict-the-winner](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0486-predict-the-winner) |
 | [0496-next-greater-element-i](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0682-baseball-game) |
 | [0733-flood-fill](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0733-flood-fill) |
@@ -486,6 +487,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0301-remove-invalid-parentheses) |
+| [0542-01-matrix](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0672-bulb-switcher-ii) |
@@ -534,6 +536,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0994-rotting-oranges) |
@@ -653,6 +656,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0115-distinct-subsequences](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0115-distinct-subsequences) |
 | [0410-split-array-largest-sum](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0486-predict-the-winner](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0486-predict-the-winner) |
+| [0542-01-matrix](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0940-distinct-subsequences-ii) |

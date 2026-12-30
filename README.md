@@ -499,6 +499,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1096-brace-expansion-ii) |
@@ -517,6 +518,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0130-surrounded-regions](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1267-count-servers-that-communicate) |
@@ -567,6 +569,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | ------- |
 | [0207-course-schedule](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0785-is-graph-bipartite) |
 | [2076-process-restricted-friend-requests](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -729,6 +732,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1267-count-servers-that-communicate) |
@@ -1076,4 +1080,12 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0207-course-schedule) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->

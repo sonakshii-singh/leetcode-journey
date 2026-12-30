@@ -488,6 +488,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0130-surrounded-regions](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0207-course-schedule) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0301-remove-invalid-parentheses) |
 | [0542-01-matrix](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0542-01-matrix) |
@@ -561,6 +562,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0547-number-of-provinces) |
 | [2076-process-restricted-friend-requests](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2097-valid-arrangement-of-pairs) |
@@ -697,6 +699,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0207-course-schedule) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sonakshii-singh/leetcode-journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/sonakshii-singh/leetcode-journey/tree/master/3620-network-recovery-pathways) |
 ## Depth-First Search
@@ -713,6 +716,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0145-binary-tree-postorder-traversal](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0207-course-schedule) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -1064,4 +1068,8 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sonakshii-singh/leetcode-journey/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->

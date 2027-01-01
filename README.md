@@ -69,6 +69,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0141-linked-list-cycle](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0160-intersection-of-two-linked-lists) |
+| [0229-majority-element-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0424-longest-repeating-character-replacement) |
@@ -124,6 +125,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 | [0136-single-number](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0136-single-number) |
 | [0200-number-of-islands](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0204-count-primes) |
+| [0229-majority-element-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0410-split-array-largest-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -341,6 +343,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 ## Sorting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0349-intersection-of-two-arrays) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0628-maximum-product-of-three-numbers) |
@@ -845,6 +848,7 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0229-majority-element-ii) |
 | [1267-count-servers-that-communicate](https://github.com/sonakshii-singh/leetcode-journey/tree/master/1267-count-servers-that-communicate) |
 | [2029-stone-game-ix](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2029-stone-game-ix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sonakshii-singh/leetcode-journey/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -1089,4 +1093,8 @@ My LeetCode solutions in C++ with clean, optimized implementations of Data Struc
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0785-is-graph-bipartite) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/sonakshii-singh/leetcode-journey/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
